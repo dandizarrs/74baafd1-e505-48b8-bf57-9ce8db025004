@@ -1,0 +1,6 @@
+1776542655s 1 https://dandiarchive.s3.amazonaws.com/zarr/74baafd1-e505-48b8-bf57-9ce8db025004/intervals/epochs/duration/.zarray?versionId=ZjfEBE7FfVG9xS6hpGMqOrmEx9q2P0nC
+1776542655s 1 https://api.dandiarchive.org/api/zarr/74baafd1-e505-48b8-bf57-9ce8db025004/files?prefix=intervals%2Fepochs%2Fduration%2F.zarray&download=true
+1776542655s 1 https://dandiarchive.s3.amazonaws.com/zarr/74baafd1-e505-48b8-bf57-9ce8db025004/intervals/epochs/start_time/.zarray?versionId=4_Sp7WUPWVYEzN9C_IclJU2gW7HptLRo
+1776542655s 1 https://api.dandiarchive.org/api/zarr/74baafd1-e505-48b8-bf57-9ce8db025004/files?prefix=intervals%2Fepochs%2Fstart_time%2F.zarray&download=true
+1776542655s 1 https://dandiarchive.s3.amazonaws.com/zarr/74baafd1-e505-48b8-bf57-9ce8db025004/intervals/epochs/stop_time/.zarray?versionId=LARiQ98E1JyTP4CjkCAohTvLngBtcTyw
+1776542655s 1 https://api.dandiarchive.org/api/zarr/74baafd1-e505-48b8-bf57-9ce8db025004/files?prefix=intervals%2Fepochs%2Fstop_time%2F.zarray&download=true
